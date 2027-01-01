@@ -3,8 +3,8 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, memory_to_segments, write_image
-from utils import Row, source_copy_name, write_summary
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, memory_to_segments, write_image
+from .utils import Row, source_copy_name, write_summary
 
 ADDRESS_LENGTHS = {'1': 2, '2': 3, '3': 4}
 

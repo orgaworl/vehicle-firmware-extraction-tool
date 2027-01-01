@@ -8,10 +8,10 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from odx_extract import extract_odx_segments
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
-from sgm_extract import extract_sgm_blocks
-from utils import Row, archive_type_from_suffix, safe, write_summary
+from .odx_extract import extract_odx_segments
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
+from .sgm_extract import extract_sgm_blocks
+from .utils import Row, archive_type_from_suffix, safe, write_summary
 
 ARCHIVE_SUFFIXES = {'.zip', '.tar', '.tgz', '.tar.gz', '.tbz', '.tbz2', '.tar.bz2', '.txz', '.tar.xz', '.7z', '.rar'}
 

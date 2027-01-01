@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-from utils import Row
+from .utils import Row
 
 
 @dataclass(frozen=True)
@@ -196,7 +196,7 @@ def write_s19(outdir: Path, prefix: str, segments: list[AddressedData], rows: li
     output_name = f'{prefix}.s19'
     target = outdir / output_name
     with target.open('w', encoding='ascii', newline='\n') as handle:
-        handle.write(_srec_record('0', 0, 2, b'firmware-extract') + '\n')
+        handle.write(_srec_record('0', 0, 2, b'ecux') + '\n')
         for segment in sorted(segments, key=lambda item: item.address):
             offset = 0
             data_len = len(segment.data)

@@ -5,8 +5,8 @@ import re
 import shutil
 from pathlib import Path
 
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
-from utils import Row, first_tag_text, parse_int_value, source_copy_name, write_summary
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
+from .utils import Row, first_tag_text, parse_int_value, source_copy_name, write_summary
 
 
 def sgm_base64_payload(block_text: str) -> tuple[str, str]:

@@ -3,8 +3,8 @@ from __future__ import annotations
 import shutil
 from pathlib import Path
 
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
-from utils import Row, source_copy_name, write_summary
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
+from .utils import Row, source_copy_name, write_summary
 
 COPY_SUFFIXES = {'.bin', '.sox', '.stt', '.iso', '.zzz', '.xsl', '.txt'}
 

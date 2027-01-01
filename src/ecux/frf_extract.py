@@ -4,8 +4,8 @@ import io
 import zipfile
 from pathlib import Path
 
-from utils import Row, write_summary
-from zip_extract import extract_zip_bytes, process_nested_files
+from .utils import Row, write_summary
+from .zip_extract import extract_zip_bytes, process_nested_files
 
 
 def decrypt_frf(encrypted_data: bytes, key_material: bytes) -> bytes:

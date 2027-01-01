@@ -19,7 +19,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
 
 SGO_HEADER = b"SGML Object File"
 DEFAULT_BCB_TYPE1_KEYS = (b"GEHEIM", b"BiWbBuD101", b"CodeRobert", b"MILKYWAY")

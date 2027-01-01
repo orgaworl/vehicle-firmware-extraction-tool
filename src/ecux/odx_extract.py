@@ -4,8 +4,8 @@ import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
-from utils import Row, child_text, clean_hex_text, find_child, local_name, source_copy_name, write_summary
+from .segment_writer import AddressedData, analyze_segments, append_segment_analysis, write_image
+from .utils import Row, child_text, clean_hex_text, find_child, local_name, source_copy_name, write_summary
 
 
 def extract_odx_segments(odx_path: Path, min_data_size: int = 0x100, base_address: int = 0) -> tuple[list[AddressedData], list[Row]]:

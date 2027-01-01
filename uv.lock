@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 
 [[package]]
@@ -24,9 +24,9 @@ wheels = [
 ]
 
 [[package]]
-name = "vehicle-sgo-firmware-extraction-tool"
+name = "ecux"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "click" },
 ]

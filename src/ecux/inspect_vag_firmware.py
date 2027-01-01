@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Inspect VAG/Audi FRF and SGO firmware containers.
 
 This is a non-flashing helper: it decrypts FRF containers enough to list their ZIP
@@ -60,7 +60,7 @@ def inspect_sgo(path: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Inspect VAG FRF/SGO firmware containers")
     parser.add_argument("files", nargs="+", type=Path)
-    parser.add_argument("--frf-key", type=Path, default=Path("data/frf.key"))
+    parser.add_argument("--frf-key", type=Path, default=Path(__file__).resolve().parent / "data" / "frf.key")
     args = parser.parse_args()
     for path in args.files:
         suffix = path.suffix.lower()
